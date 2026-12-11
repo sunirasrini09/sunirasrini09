@@ -94,3 +94,5 @@ I enjoy building practical software and connected systems that bridge hardware a
   <a href="https://github.com/sunirasrini09"><img src="https://img.shields.io/badge/GitHub-sunirasrini09-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/radhika-s-48438425a/"><img src="https://img.shields.io/badge/LinkedIn-Radhika%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer&text=Building.%20Learning.%20Innovating.&fontSize=22&fontColor=ffffff&fontAlignY=68" width="100%" alt="Building. Learning. Innovating."/>
