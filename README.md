@@ -73,9 +73,11 @@ Computer Science and Engineering graduate specializing in Internet of Things, in
 
 ## Contribution Activity
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sunirasrini09/sunirasrini09/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunirasrini09/sunirasrini09/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sunirasrini09/sunirasrini09/output/github-contribution-grid-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/sunirasrini09/sunirasrini09/output/github-contribution-grid-snake.svg" width="100%" alt="Neon purple contribution snake"/>
+</picture>
 
 ## Connect
 
