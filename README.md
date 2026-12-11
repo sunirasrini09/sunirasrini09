@@ -1,20 +1,26 @@
-# Hi, I'm Radhika S. 👋
 
 <p align="center">
   <img src="assets/lavender-banner.png" width="100%" alt="Radhika's developer banner"/>
 </p>
 
-<p align="center">
-  <img src="assets/avatar.gif" width="145" alt="Radhika's animated avatar"/>
-</p>
+<table align="center" border="0">
+<tr>
+<td width="145" align="center" valign="middle">
+  <img src="assets/avatar.gif" width="115" alt="Radhika's animated avatar"/>
+</td>
+<td align="left" valign="middle">
+  <h2>Hi, I'm Radhika S. 👋</h2>
+  <strong>CSE (IoT) Graduate</strong><br/>
+  Python Developer | AI & IoT Enthusiast
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <strong>CSE (IoT) Graduate · Class of 2020 | Python Developer | AI & IoT Enthusiast</strong>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1200&color=9B79B8&center=true&vCenter=true&width=550&lines=Building+Intelligent+Solutions;Exploring+AI%2C+ML+%26+IoT;Connecting+Hardware+with+Software" alt="Typing animation"/>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1200&color=9B79B8&center=true&vCenter=true&width=550&lines=Building+Intelligent+Solutions;Exploring+AI%2C+ML+%26+IoT;Connecting+Hardware+with+Software" alt="Typing animation"/>
-</p>
+---
 
 ## About
 
@@ -31,7 +37,7 @@ Computer Science and Engineering graduate specializing in Internet of Things, in
 
 **AI / ML:** TensorFlow · Keras · Scikit-learn · Pandas · NumPy · Matplotlib · LSTM · RAG
 
-**IoT & Embedded:** ESP32 · Arduino · Sensors · Real-time data acquisition
+**IoT & Embedded:** ESP32 · Arduino · Sensors · Real-time Data Acquisition
 
 **Web & Backend:** HTML · CSS · Flask · Node.js · Express · REST APIs
 
@@ -39,12 +45,11 @@ Computer Science and Engineering graduate specializing in Internet of Things, in
 
 ## Featured Projects
 
-| Project | What it does | Technologies |
+| Project | Description | Technologies |
 |---|---|---|
-| [Smart IV Bottle Monitoring System] | Monitors IV fluid levels and infusion status using sensors, with a web dashboard and automated alerts. | ESP32 · IoT · Python · ML |
-| [AgriGrowth](https://github.com/sunirasrini09/AgriGrowth) | Forecasts Onion and Wheat commodity prices across regional zones using historical market data. | Python · LSTM · Flask · Firebase |
-| [PeriScope](https://github.com/sunirasrini09/Periscope) | Organizes oncology patient records into a reviewable timeline, with document extraction and source tracking. | Web · OCR · Firebase · Supabase |
-
+| **Smart IV Bottle Monitoring System** | Monitors IV fluid levels and infusion status using sensors, with a web dashboard and automated alerts. | ESP32 · IoT · Python · ML |
+| [**AgriGrowth**](https://github.com/sunirasrini09/AgriGrowth) | Forecasts Onion and Wheat commodity prices across regional zones using historical market data. | Python · LSTM · Flask · Firebase |
+| [**PeriScope**](https://github.com/sunirasrini09/Periscope) | Organizes oncology patient records into a reviewable timeline, with document extraction and source tracking. | Web · OCR · Firebase · Supabase |
 
 ## Experience
 
@@ -54,7 +59,7 @@ Computer Science and Engineering graduate specializing in Internet of Things, in
 ## Achievements & Certifications
 
 - Finalist — Enviro-Solvers Hackathon, Tamil Nadu Pollution Control Board
-- Research publication — *Medico: Transforming Intravenous Therapy with Machine Learning and Internet of Things*
+- Research Publication — *Medico: Transforming Intravenous Therapy with Machine Learning and Internet of Things*
 - IBM — RAG and Agentic AI
 - Cisco — CCNA Networking and Python Essentials
 - NPTEL — Introduction to IoT, Industrial 4.0 (IoT) and Cloud Computing
@@ -66,13 +71,11 @@ Computer Science and Engineering graduate specializing in Internet of Things, in
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sunirasrini09&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
 </p>
 
-
 ## Contribution Activity
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/sunirasrini09/sunirasrini09/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake"/>
 </p>
-
 
 ## Connect
 
@@ -82,4 +85,6 @@ Computer Science and Engineering graduate specializing in Internet of Things, in
   <a href="mailto:radzz0904@gmail.com">Email</a>
 </p>
 
-<p align="center"><em>Building. Learning. Innovating.</em> 💜</p>
+<p align="center">
+  <em>Building. Learning. Innovating.</em> 💜
+</p>
