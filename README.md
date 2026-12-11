@@ -4,21 +4,25 @@
 
 ---
 
-## About
+## 👩‍💻 About Me
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1200&color=9B79B8&center=true&vCenter=true&width=600&lines=Building+Intelligent+Solutions;Exploring+AI%2C+ML+%26+IoT;Connecting+Hardware+with+Software" alt="Typing animation"/>
+</p>
 
 <table border="0">
 <tr>
 <td valign="middle">
 
-**Radhika S.**
-Computer Science and Engineering Graduate (IoT Specialization)
+**Hi, I'm Radhika S.** 👋
+CSE (IoT) graduate · Python Developer · AI & IoT enthusiast
 
-Computer Science and Engineering graduate specializing in the Internet of Things, with a focus on building practical software and connected systems.
+I enjoy building practical software and connected systems that bridge hardware and intelligence.
 
-- Python development, machine learning and web applications
-- IoT prototyping with ESP32, Arduino and sensor integration
-- Real-time monitoring, dashboards and cloud-connected systems
-- Generative AI, Retrieval-Augmented Generation (RAG) and intelligent automation
+- 🐍 Python development, machine learning and web applications
+- 🔌 IoT prototyping with ESP32, Arduino and sensor integration
+- 📊 Real-time monitoring, dashboards and cloud-connected systems
+- 🤖 Exploring Generative AI, RAG and intelligent automation
 
 </td>
 <td width="230" align="center" valign="middle">
