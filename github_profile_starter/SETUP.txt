@@ -1,0 +1,12 @@
+RADHIKA GITHUB PROFILE STARTER
+
+1. Extract this ZIP.
+2. Edit README.md: replace YOUR_GITHUB_USERNAME, YOUR_LINKEDIN_URL, and each REPLACE_WITH_* project repository name.
+3. Create a PUBLIC GitHub repository whose name exactly matches your GitHub username.
+4. Use GitHub Desktop: clone that empty repository to your computer. Copy the contents of this folder (README.md, assets, and .github) into the cloned repository.
+5. In GitHub Desktop, commit to main and click Push origin.
+6. In the GitHub repository, open Settings > Actions > General. Under Workflow permissions, select Read and write permissions and save.
+7. Open Actions > Generate contribution snake > Run workflow.
+8. Refresh your profile page: https://github.com/YOUR_GITHUB_USERNAME
+
+The avatar GIF uses a slower 750 ms frame interval. The typing animation and contribution snake run independently.
